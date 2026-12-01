@@ -50,7 +50,7 @@ Kantýna + Svoboda backups (Mon/Tue/Fri 7–11 h, only when the live site is sta
   Windows task:      scripts/local-scrape.ps1                                 ("data: update menu (local)") — disabled since 2026-11-23
 ```
 
-All three writers commit to master, so pushes race; the backups reset to `origin/master` before each run and simply retry next run on a rejected push.
+All three writers commit to master, so pushes race; the backups reset to `origin/master` before each run. On a failed push `server-scrape.sh` re-applies the scraped restaurants onto the latest master (`scripts/reapply-menu.js`) and retries, up to 5 pushes; the disabled Windows script only retries on its next run.
 
 - **scrapers/** — One file per restaurant, each exports an async function returning a standardized object
 - **scrapers/run-light.js** — Orchestrator: runs all scrapers, upserts into JSON, sorts daily-menu restaurants first, then static-menu ones (each group by Czech collation)

@@ -61,18 +61,41 @@ fi
 node scrapers/run-local.js
 scrape_exit=$?
 
-if [ -n "$(git status --porcelain docs/menu-data.json)" ]; then
+commit_menu() {
   git add docs/menu-data.json docs/index.html
   git commit --quiet -m "data: update menu (server)" || { log "ERROR: commit failed"; exit 1; }
-  if git push --quiet origin HEAD:master; then
-    log "pushed updated menu"
-  else
-    # CI may have pushed meanwhile - next run resets and retries
-    log "push rejected (CI pushed meanwhile), will retry next run"
-  fi
+}
+
+exit_code=$scrape_exit
+if [ -n "$(git status --porcelain docs/menu-data.json)" ]; then
+  commit_menu
+  attempt=1
+  result="pushed updated menu"
+  until git push --quiet origin HEAD:master; do
+    if [ "$attempt" -ge 5 ]; then
+      result="ERROR: push failed $attempt times, giving up until next run"
+      exit_code=1
+      break
+    fi
+    attempt=$((attempt + 1))
+    # Usually CI pushed meanwhile: put the scraped menus on top of the latest
+    # master and push again, without scraping a second time
+    log "push failed, reapplying on latest master (attempt $attempt)"
+    scraped="$(git rev-parse HEAD)"
+    sleep 5
+    git fetch --quiet origin master || { log "ERROR: git fetch failed"; exit 1; }
+    git reset --hard --quiet origin/master || { log "ERROR: git reset failed"; exit 1; }
+    { node scripts/reapply-menu.js "$scraped" && node scripts/prerender.js; } || { log "ERROR: reapply failed"; exit 1; }
+    if [ -z "$(git status --porcelain docs/menu-data.json)" ]; then
+      result="master already has these menus"
+      break
+    fi
+    commit_menu
+  done
+  log "$result"
 else
   log "no data changes"
 fi
 
 log "=== run finished (scrape exit $scrape_exit) ==="
-exit $scrape_exit
+exit $exit_code
