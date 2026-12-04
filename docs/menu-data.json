@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-04T08:16:41.296Z",
+  "lastUpdated": "2026-12-04T08:31:53.732Z",
   "restaurants": [
     {
       "name": "Bistro a Kavárna Na náměstí",
       "source": "https://kavarnananamesti.cz/#Menu",
       "phone": "+420 739 563 091",
-      "menuDate": "Čtvrtek 3. 12.",
-      "scrapedAt": "2026-12-04T08:15:57.419Z",
+      "menuDate": "Pátek 4. 12.",
+      "scrapedAt": "2026-12-04T08:31:12.799Z",
       "sections": [
         {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Vývar s hovězím masem a celestýnskými nudlemi",
+              "name": "Kulajda s pošírovaným vejcem",
               "price": "85 Kč"
             },
             {
@@ -20,16 +20,12 @@
               "price": "245 Kč"
             },
             {
-              "name": "Čočkový dhal s pečenými batáty a nakládaným květákem",
-              "price": "245 Kč"
+              "name": "Chicken burger s cheddarem a slaninovou majonézou, hranolky",
+              "price": "295 Kč"
             },
             {
-              "name": "Vepřové s tmavou křenovou omáčkou, fazolovým ragú a bramborovými šiškami",
-              "price": "245 Kč"
-            },
-            {
-              "name": "Holandský řízek s bramborovou kaší a okurkou",
-              "price": "255 Kč"
+              "name": "Hovězí roštěná na houbách s jasmínovou rýží",
+              "price": "275 Kč"
             },
             {
               "name": "Španělský ptáček s pošírovaným vejcem a jasmínovou rýží",
@@ -38,6 +34,14 @@
             {
               "name": "Konfitované kachní stehno s kedlubnovým zelím a bramborovými noky",
               "price": "355 Kč"
+            },
+            {
+              "name": "Holandský řízek s bramborovou kaší a okurkou",
+              "price": "255 Kč"
+            },
+            {
+              "name": "Čočkový dhal s pečenými batáty a nakládaným květákem",
+              "price": "245 Kč"
             }
           ]
         },
@@ -70,15 +74,11 @@
               "price": "95 Kč"
             },
             {
-              "name": "Brownie",
+              "name": "Linecký koláč s hruškami a lískovými ořechy",
               "price": "95 Kč"
             },
             {
               "name": "Dort s lesním ovocem a mascarpone",
-              "price": "95 Kč"
-            },
-            {
-              "name": "Lotuskový cheesecake",
               "price": "95 Kč"
             },
             {
@@ -107,7 +107,7 @@
       "source": "https://pohotovka.cz/#menu",
       "phone": "+420 775 104 350",
       "menuDate": "04.12.2026",
-      "scrapedAt": "2026-12-04T08:16:11.886Z",
+      "scrapedAt": "2026-12-04T08:31:25.105Z",
       "sections": [
         {
           "title": "Polévky",
@@ -322,7 +322,7 @@
       "source": "https://pivovarfood.cz/#catering",
       "phone": "+420 274 772 837",
       "menuDate": "",
-      "scrapedAt": "2026-12-04T08:16:10.984Z",
+      "scrapedAt": "2026-12-04T08:31:24.316Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -444,7 +444,7 @@
       "source": "https://reporyjskasokolovna.cz/",
       "phone": "+420 731 484 493",
       "menuDate": "Pátek 4.12.",
-      "scrapedAt": "2026-12-04T08:15:58.716Z",
+      "scrapedAt": "2026-12-04T08:31:13.861Z",
       "sections": [
         {
           "title": "POLÉVKA",
@@ -736,7 +736,7 @@
       "source": "https://www.instagram.com/svoboda_reznictvi/",
       "phone": "+420 251 625 847",
       "menuDate": "30.11. - 4.12.",
-      "scrapedAt": "2026-12-04T08:16:24.467Z",
+      "scrapedAt": "2026-12-04T08:31:37.075Z",
       "sections": [
         {
           "title": "Pondělí",
@@ -830,7 +830,7 @@
       "source": "https://menunet.cz/restaurace/ChIJ78awPAC9C0cRPWrWLiVLFyE/delivery-menu-id/",
       "phone": "+420 731 585 442",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-04T08:16:41.289Z",
+      "scrapedAt": "2026-12-04T08:31:53.724Z",
       "sections": [
         {
           "title": "DÖNER KEBAB",
@@ -1031,7 +1031,7 @@
       "source": "https://pippigrill-stodulky.choiceqr.com/section:menu/sendvice-s-pastrami",
       "phone": "+420 774 304 494",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-04T08:16:11.075Z",
+      "scrapedAt": "2026-12-04T08:31:24.418Z",
       "sections": [
         {
           "title": "Do křupava smažené",
@@ -1104,7 +1104,7 @@
       "source": "https://mamabowl.cz/menu",
       "phone": "+420 704 246 868",
       "menuDate": "",
-      "scrapedAt": "2026-12-04T08:16:24.659Z",
+      "scrapedAt": "2026-12-04T08:31:37.267Z",
       "sections": [
         {
           "title": "Happy Hour",
@@ -1312,7 +1312,7 @@
       "source": "https://speedlo.cz/app/pizzacipolla/papa-cipolla-reporyje/wb/menu",
       "phone": "+420 725 558 866",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-04T08:16:11.075Z",
+      "scrapedAt": "2026-12-04T08:31:24.418Z",
       "sections": [
         {
           "title": "Nejprodávanější",
