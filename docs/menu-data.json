@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-05T14:01:35.560Z",
+  "lastUpdated": "2026-12-05T14:16:10.564Z",
   "restaurants": [
     {
       "name": "Bistro a Kavárna Na náměstí",
       "source": "https://kavarnananamesti.cz/#Menu",
       "phone": "+420 739 563 091",
       "menuDate": "Sobota 5. 12.",
-      "scrapedAt": "2026-12-05T14:01:16.593Z",
+      "scrapedAt": "2026-12-05T14:15:52.147Z",
       "sections": [
         {
           "title": "Hlavní jídla",
@@ -111,7 +111,7 @@
       "source": "https://pohotovka.cz/#menu",
       "phone": "+420 775 104 350",
       "menuDate": "05.12.2026",
-      "scrapedAt": "2026-12-05T14:01:18.724Z",
+      "scrapedAt": "2026-12-05T14:15:54.092Z",
       "sections": [
         {
           "title": "Polévky",
@@ -140,10 +140,6 @@
             {
               "name": "Davelské špekáčky na černém pivu, vařený brambor (200g)",
               "price": "159 Kč"
-            },
-            {
-              "name": "Grilovaná horní kuřecí stehna TEXAS 2 ks, smažené hranolky, ďábelská omáčka (2ks)",
-              "price": "169 Kč"
             },
             {
               "name": "Pikantní vepřová směs \"Pohotovka\" se žampióny  a zeleninou sypané sýrem ,4ks domácích bramboráčků (150g)",
@@ -312,7 +308,7 @@
       "source": "https://pivovarfood.cz/#catering",
       "phone": "+420 274 772 837",
       "menuDate": "",
-      "scrapedAt": "2026-12-05T14:01:17.907Z",
+      "scrapedAt": "2026-12-05T14:15:53.239Z",
       "sections": [
         {
           "title": "Víkend",
@@ -332,7 +328,7 @@
       "source": "https://reporyjskasokolovna.cz/",
       "phone": "+420 731 484 493",
       "menuDate": "Pátek 4.12.",
-      "scrapedAt": "2026-12-05T14:01:17.907Z",
+      "scrapedAt": "2026-12-05T14:15:53.238Z",
       "sections": [
         {
           "title": "POLÉVKA",
@@ -620,7 +616,7 @@
       "source": "https://www.instagram.com/svoboda_reznictvi/",
       "phone": "+420 251 625 847",
       "menuDate": "30.11. - 4.12.",
-      "scrapedAt": "2026-12-05T14:01:18.725Z",
+      "scrapedAt": "2026-12-05T14:15:54.092Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -639,7 +635,7 @@
       "source": "https://menunet.cz/restaurace/ChIJ78awPAC9C0cRPWrWLiVLFyE/delivery-menu-id/",
       "phone": "+420 731 585 442",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-05T14:01:35.554Z",
+      "scrapedAt": "2026-12-05T14:16:10.557Z",
       "sections": [
         {
           "title": "DÖNER KEBAB",
@@ -840,7 +836,7 @@
       "source": "https://pippigrill-stodulky.choiceqr.com/section:menu/sendvice-s-pastrami",
       "phone": "+420 774 304 494",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-05T14:01:17.908Z",
+      "scrapedAt": "2026-12-05T14:15:53.239Z",
       "sections": [
         {
           "title": "Do křupava smažené",
@@ -913,7 +909,7 @@
       "source": "https://mamabowl.cz/menu",
       "phone": "+420 704 246 868",
       "menuDate": "",
-      "scrapedAt": "2026-12-05T14:01:19.071Z",
+      "scrapedAt": "2026-12-05T14:15:54.400Z",
       "sections": [
         {
           "title": "Happy Hour",
@@ -1121,7 +1117,7 @@
       "source": "https://speedlo.cz/app/pizzacipolla/papa-cipolla-reporyje/wb/menu",
       "phone": "+420 725 558 866",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-05T14:01:17.908Z",
+      "scrapedAt": "2026-12-05T14:15:53.239Z",
       "sections": [
         {
           "title": "Nejprodávanější",
