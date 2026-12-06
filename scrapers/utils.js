@@ -112,6 +112,55 @@ function weekRangeOf(date) {
   return `${fmt(monday)} - ${fmt(friday)}`;
 }
 
+// Czech OCR via tesseract.js. Two failure modes of Tesseract.recognize() make
+// it unsafe in an unattended scrape when the language-data download fails
+// ("TypeError: fetch failed", seen in CI on 2026-12-02):
+//  - without an errorHandler it *throws* from a worker message handler — an
+//    uncaught exception that kills the whole scrape, past every try/catch;
+//  - with a no-op errorHandler the promise never settles (the job hangs).
+// So we own the worker: the errorHandler rejects our own promise, a timeout
+// backstops silent hangs, and one retry covers transient CDN/network blips.
+async function ocrOnce(buffer, workerOptions, timeoutMs) {
+  const { createWorker } = require("tesseract.js");
+  let fail;
+  const failed = new Promise((_, reject) => (fail = reject));
+  failed.catch(() => {});
+  let timer;
+  const timedOut = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error("OCR timed out")), timeoutMs);
+  });
+  timedOut.catch(() => {});
+  const creating = createWorker("ces", 1, {
+    ...workerOptions,
+    errorHandler: (e) => fail(e instanceof Error ? e : new Error(String(e))),
+  });
+  creating.catch(() => {});
+  try {
+    const worker = await Promise.race([creating, failed, timedOut]);
+    return await Promise.race([worker.recognize(buffer), failed, timedOut]);
+  } finally {
+    clearTimeout(timer);
+    // Also reaps a worker that finished starting after we gave up on it
+    creating.then((w) => w.terminate()).catch(() => {});
+  }
+}
+
+async function ocrImage(
+  buffer,
+  { attempts = 2, timeoutMs = 120000, workerOptions = {} } = {},
+) {
+  let lastErr;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      return await ocrOnce(buffer, workerOptions, timeoutMs);
+    } catch (err) {
+      lastErr = err;
+      if (i < attempts - 1) await new Promise((r) => setTimeout(r, 3000));
+    }
+  }
+  throw lastErr;
+}
+
 module.exports = {
   readData,
   writeData,
@@ -120,5 +169,6 @@ module.exports = {
   CLOSED_DAY_RE,
   stripAllergens,
   weekRangeOf,
+  ocrImage,
   DATA_PATH,
 };

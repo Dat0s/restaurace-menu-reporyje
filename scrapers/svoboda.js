@@ -1,13 +1,13 @@
 const fs = require("fs");
 const path = require("path");
 const puppeteer = require("puppeteer");
-const Tesseract = require("tesseract.js");
 const { runPythonScraper } = require("./py-bridge");
 const {
   isMenuFresh,
   CLOSED_DAY_RE,
   stripAllergens,
   weekRangeOf,
+  ocrImage,
 } = require("./utils");
 
 const USER_AGENT =
@@ -345,7 +345,7 @@ async function ocrImages(images, source) {
 
     const {
       data: { text },
-    } = await Tesseract.recognize(imgBuffer, "ces");
+    } = await ocrImage(imgBuffer);
     console.log("  OCR text length:", text.length);
 
     if (/denn[ií]\s*menu/i.test(text)) {
@@ -617,7 +617,7 @@ async function ocrLocalImage(baseName) {
   try {
     ({
       data: { text },
-    } = await Tesseract.recognize(buf, "ces"));
+    } = await ocrImage(buf));
   } catch (e) {
     console.log("  OCR of local image failed:", e.message);
     return null;

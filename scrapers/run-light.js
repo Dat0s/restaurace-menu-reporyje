@@ -106,7 +106,11 @@ async function main() {
   console.log("Data saved to menu-data.json");
 }
 
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
+// Exit explicitly: a tesseract.js worker abandoned after a failed language
+// download would otherwise keep the process (and the CI job) alive.
+main()
+  .then(() => process.exit(0))
+  .catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });

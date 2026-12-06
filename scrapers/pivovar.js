@@ -1,6 +1,5 @@
 const puppeteer = require("puppeteer");
-const Tesseract = require("tesseract.js");
-const { stripAllergens } = require("./utils");
+const { stripAllergens, ocrImage } = require("./utils");
 
 async function scrapePivovar() {
   const day = new Date().getDay(); // 0 = Sunday, 6 = Saturday
@@ -90,7 +89,7 @@ async function scrapePivovar() {
 
     const {
       data: { text },
-    } = await Tesseract.recognize(imgBuffer, "ces");
+    } = await ocrImage(imgBuffer);
 
     // Parse OCR text into menu items
     const rawLines = text
