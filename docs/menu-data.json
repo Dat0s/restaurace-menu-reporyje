@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-13T15:31:23.097Z",
+  "lastUpdated": "2026-12-13T15:46:15.273Z",
   "restaurants": [
     {
       "name": "Bistro a Kavárna Na náměstí",
       "source": "https://kavarnananamesti.cz/#Menu",
       "phone": "+420 739 563 091",
       "menuDate": "Neděle 13. 12.",
-      "scrapedAt": "2026-12-13T15:31:05.352Z",
+      "scrapedAt": "2026-12-13T15:45:55.586Z",
       "sections": [
         {
           "title": "Hlavní jídla",
@@ -119,19 +119,11 @@
       "source": "https://pohotovka.cz/#menu",
       "phone": "+420 775 104 350",
       "menuDate": "13.12.2026",
-      "scrapedAt": "2026-12-13T15:31:07.121Z",
+      "scrapedAt": "2026-12-13T15:45:57.104Z",
       "sections": [
         {
           "title": "Polévky",
           "items": [
-            {
-              "name": "Hovězí vývar s masem a játrovými knedlíčky, babiččiny nudle (0,33l)",
-              "price": "44 Kč"
-            },
-            {
-              "name": "Šumavská bramboračka se směsí lesních hub (0,33l)",
-              "price": "44 Kč"
-            },
             {
               "name": "Chléb (Ks)",
               "price": "3 Kč"
@@ -143,55 +135,6 @@
             {
               "name": "Změna přílohy za hranolky, krokety, bramborovou kaši",
               "price": "10 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Hlavní jídla",
-          "items": [
-            {
-              "name": "Domácí uzená krkovicka s bramborovou kaší, znojemská okurka (150g)",
-              "price": "159 Kč"
-            },
-            {
-              "name": "Hamburská vepřová kýta s houskovým knedlíkem (150g)",
-              "price": "159 Kč"
-            },
-            {
-              "name": "Houbové rizoto s kuřecím masem,  anglickou slaninou, sypané parmezánem, zdobené rukolou (300g)",
-              "price": "159 Kč"
-            },
-            {
-              "name": "Sekaná svíčková svíčková  na  smetaně s houskovým  knedlíkem (200g)",
-              "price": "159 Kč"
-            },
-            {
-              "name": "Slovenské halušky s brynzou, škvařenou slaninou a cibulkou (300g)",
-              "price": "159 Kč"
-            },
-            {
-              "name": "Sváteční Táborská bašta  s vepřovou pečení, moravským uzeným a klobásou, bílé zelí,variace knedlíků (200g)",
-              "price": "169 Kč"
-            },
-            {
-              "name": "Vepřová pečeně na červeném víně ,houskové knedlíky (150g)",
-              "price": "159 Kč"
-            },
-            {
-              "name": "Vepřová pečeně s dijonskou omáčkou, bramborová kaše (150g)",
-              "price": "159 Kč"
-            },
-            {
-              "name": "Vepřová pečeně s dijonskou omáčkou, domácí bramborová kaše (150g)",
-              "price": "169 Kč"
-            },
-            {
-              "name": "Vepřová plec na pepři, dušená ryže (150g)",
-              "price": "159 Kč"
-            },
-            {
-              "name": "Moravský vrabec se špenátem, domácí bramborový knedlík (150g)",
-              "price": "159 Kč"
             }
           ]
         },
@@ -235,7 +178,7 @@
       "phone": "+420 739 657 009",
       "menuDate": "",
       "isFallback": true,
-      "scrapedAt": "2026-12-13T15:31:23.089Z",
+      "scrapedAt": "2026-12-13T15:46:15.268Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -255,7 +198,7 @@
       "source": "https://pivovarfood.cz/#catering",
       "phone": "+420 274 772 837",
       "menuDate": "",
-      "scrapedAt": "2026-12-13T15:31:06.420Z",
+      "scrapedAt": "2026-12-13T15:45:56.600Z",
       "sections": [
         {
           "title": "Víkend",
@@ -275,7 +218,7 @@
       "source": "https://reporyjskasokolovna.cz/",
       "phone": "+420 731 484 493",
       "menuDate": "Pondělí 7.12.",
-      "scrapedAt": "2026-12-13T15:31:06.420Z",
+      "scrapedAt": "2026-12-13T15:45:56.600Z",
       "sections": [
         {
           "title": "",
@@ -563,7 +506,7 @@
       "source": "https://www.instagram.com/svoboda_reznictvi/",
       "phone": "+420 251 625 847",
       "menuDate": "7.12. - 11.12.",
-      "scrapedAt": "2026-12-13T15:31:07.121Z",
+      "scrapedAt": "2026-12-13T15:45:57.104Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -582,7 +525,7 @@
       "source": "https://menunet.cz/restaurace/ChIJ78awPAC9C0cRPWrWLiVLFyE/delivery-menu-id/",
       "phone": "+420 731 585 442",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T15:31:23.089Z",
+      "scrapedAt": "2026-12-13T15:46:15.268Z",
       "sections": [
         {
           "title": "DÖNER KEBAB",
@@ -783,7 +726,7 @@
       "source": "https://pippigrill-stodulky.choiceqr.com/section:menu/sendvice-s-pastrami",
       "phone": "+420 774 304 494",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T15:31:06.421Z",
+      "scrapedAt": "2026-12-13T15:45:56.601Z",
       "sections": [
         {
           "title": "Do křupava smažené",
@@ -1064,7 +1007,7 @@
       "source": "https://speedlo.cz/app/pizzacipolla/papa-cipolla-reporyje/wb/menu",
       "phone": "+420 725 558 866",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T15:31:06.421Z",
+      "scrapedAt": "2026-12-13T15:45:56.600Z",
       "sections": [
         {
           "title": "Nejprodávanější",
