@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-13T12:46:08.115Z",
+  "lastUpdated": "2026-12-13T13:01:33.743Z",
   "restaurants": [
     {
       "name": "Bistro a Kavárna Na náměstí",
       "source": "https://kavarnananamesti.cz/#Menu",
       "phone": "+420 739 563 091",
       "menuDate": "Neděle 13. 12.",
-      "scrapedAt": "2026-12-13T12:45:49.229Z",
+      "scrapedAt": "2026-12-13T13:01:15.429Z",
       "sections": [
         {
           "title": "Hlavní jídla",
@@ -119,17 +119,17 @@
       "source": "https://pohotovka.cz/#menu",
       "phone": "+420 775 104 350",
       "menuDate": "13.12.2026",
-      "scrapedAt": "2026-12-13T12:45:51.157Z",
+      "scrapedAt": "2026-12-13T13:01:17.362Z",
       "sections": [
         {
           "title": "Polévky",
           "items": [
             {
-              "name": "Gulášová z mletého masa s bramborem (0,33l)",
+              "name": "Hovězí vývar s masem a játrovými knedlíčky, babiččiny nudle (0,33l)",
               "price": "44 Kč"
             },
             {
-              "name": "Hovězí vývar s masem a játrovými knedlíčky, babiččiny nudle (0,33l)",
+              "name": "Šumavská bramboračka se směsí lesních hub (0,33l)",
               "price": "44 Kč"
             },
             {
@@ -160,10 +160,6 @@
             {
               "name": "Houbové rizoto s kuřecím masem,  anglickou slaninou, sypané parmezánem, zdobené rukolou (300g)",
               "price": "159 Kč"
-            },
-            {
-              "name": "Kuřecí řízečky domácí bramborový salát, citron (150g)",
-              "price": "169 Kč"
             },
             {
               "name": "Sekaná svíčková svíčková  na  smetaně s houskovým  knedlíkem (200g)",
@@ -235,7 +231,7 @@
       "phone": "+420 739 657 009",
       "menuDate": "",
       "isFallback": true,
-      "scrapedAt": "2026-12-13T12:46:08.109Z",
+      "scrapedAt": "2026-12-13T13:01:33.736Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -255,7 +251,7 @@
       "source": "https://pivovarfood.cz/#catering",
       "phone": "+420 274 772 837",
       "menuDate": "",
-      "scrapedAt": "2026-12-13T12:45:50.478Z",
+      "scrapedAt": "2026-12-13T13:01:16.826Z",
       "sections": [
         {
           "title": "Víkend",
@@ -275,7 +271,7 @@
       "source": "https://reporyjskasokolovna.cz/",
       "phone": "+420 731 484 493",
       "menuDate": "Pondělí 7.12.",
-      "scrapedAt": "2026-12-13T12:45:50.478Z",
+      "scrapedAt": "2026-12-13T13:01:16.826Z",
       "sections": [
         {
           "title": "",
@@ -563,7 +559,7 @@
       "source": "https://www.instagram.com/svoboda_reznictvi/",
       "phone": "+420 251 625 847",
       "menuDate": "7.12. - 11.12.",
-      "scrapedAt": "2026-12-13T12:45:51.157Z",
+      "scrapedAt": "2026-12-13T13:01:17.362Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -582,7 +578,7 @@
       "source": "https://menunet.cz/restaurace/ChIJ78awPAC9C0cRPWrWLiVLFyE/delivery-menu-id/",
       "phone": "+420 731 585 442",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T12:46:08.109Z",
+      "scrapedAt": "2026-12-13T13:01:33.736Z",
       "sections": [
         {
           "title": "DÖNER KEBAB",
@@ -783,7 +779,7 @@
       "source": "https://pippigrill-stodulky.choiceqr.com/section:menu/sendvice-s-pastrami",
       "phone": "+420 774 304 494",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T12:45:50.479Z",
+      "scrapedAt": "2026-12-13T13:01:16.827Z",
       "sections": [
         {
           "title": "Do křupava smažené",
@@ -856,7 +852,7 @@
       "source": "https://mamabowl.cz/menu",
       "phone": "+420 704 246 868",
       "menuDate": "",
-      "scrapedAt": "2026-12-13T12:45:51.358Z",
+      "scrapedAt": "2026-12-13T13:01:17.530Z",
       "sections": [
         {
           "title": "Happy Hour",
@@ -1064,7 +1060,7 @@
       "source": "https://speedlo.cz/app/pizzacipolla/papa-cipolla-reporyje/wb/menu",
       "phone": "+420 725 558 866",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T12:45:50.478Z",
+      "scrapedAt": "2026-12-13T13:01:16.827Z",
       "sections": [
         {
           "title": "Nejprodávanější",
