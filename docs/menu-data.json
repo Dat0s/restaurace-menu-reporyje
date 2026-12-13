@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-13T12:01:30.126Z",
+  "lastUpdated": "2026-12-13T12:16:21.402Z",
   "restaurants": [
     {
       "name": "Bistro a Kavárna Na náměstí",
       "source": "https://kavarnananamesti.cz/#Menu",
       "phone": "+420 739 563 091",
       "menuDate": "Neděle 13. 12.",
-      "scrapedAt": "2026-12-13T12:01:12.294Z",
+      "scrapedAt": "2026-12-13T12:16:01.910Z",
       "sections": [
         {
           "title": "Hlavní jídla",
@@ -119,7 +119,7 @@
       "source": "https://pohotovka.cz/#menu",
       "phone": "+420 775 104 350",
       "menuDate": "13.12.2026",
-      "scrapedAt": "2026-12-13T12:01:14.122Z",
+      "scrapedAt": "2026-12-13T12:16:03.253Z",
       "sections": [
         {
           "title": "Polévky",
@@ -150,6 +150,10 @@
           "title": "Hlavní jídla",
           "items": [
             {
+              "name": "Cmunda po kaplicku ( uzená krkovice, bílé zelí, bramborák sypaný vídeňskou cibulkou) (150g)",
+              "price": "159 Kč"
+            },
+            {
               "name": "Domácí uzená krkovicka s bramborovou kaší, znojemská okurka (150g)",
               "price": "159 Kč"
             },
@@ -162,6 +166,10 @@
               "price": "159 Kč"
             },
             {
+              "name": "Kuřecí řízečky domácí bramborový salát, citron (150g)",
+              "price": "169 Kč"
+            },
+            {
               "name": "Sekaná svíčková svíčková  na  smetaně s houskovým  knedlíkem (200g)",
               "price": "159 Kč"
             },
@@ -170,12 +178,12 @@
               "price": "159 Kč"
             },
             {
-              "name": "Smažený kuřecí řízek, citrón, domácí bramborový salát (150g)",
+              "name": "Sváteční Táborská bašta  s vepřovou pečení, moravským uzeným a klobásou, bílé zelí,variace knedlíků (200g)",
               "price": "169 Kč"
             },
             {
-              "name": "Sváteční Táborská bašta  s vepřovou pečení, moravským uzeným a klobásou, bílé zelí,variace knedlíků (200g)",
-              "price": "169 Kč"
+              "name": "Vepřová pečeně na červeném víně ,houskové knedlíky (150g)",
+              "price": "159 Kč"
             },
             {
               "name": "Vepřová pečeně s dijonskou omáčkou, domácí bramborová kaše (150g)",
@@ -231,7 +239,7 @@
       "phone": "+420 739 657 009",
       "menuDate": "",
       "isFallback": true,
-      "scrapedAt": "2026-12-13T12:01:30.121Z",
+      "scrapedAt": "2026-12-13T12:16:21.396Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -251,7 +259,7 @@
       "source": "https://pivovarfood.cz/#catering",
       "phone": "+420 274 772 837",
       "menuDate": "",
-      "scrapedAt": "2026-12-13T12:01:13.380Z",
+      "scrapedAt": "2026-12-13T12:16:02.798Z",
       "sections": [
         {
           "title": "Víkend",
@@ -271,7 +279,7 @@
       "source": "https://reporyjskasokolovna.cz/",
       "phone": "+420 731 484 493",
       "menuDate": "Pondělí 7.12.",
-      "scrapedAt": "2026-12-13T12:01:13.380Z",
+      "scrapedAt": "2026-12-13T12:16:02.798Z",
       "sections": [
         {
           "title": "",
@@ -559,7 +567,7 @@
       "source": "https://www.instagram.com/svoboda_reznictvi/",
       "phone": "+420 251 625 847",
       "menuDate": "7.12. - 11.12.",
-      "scrapedAt": "2026-12-13T12:01:14.122Z",
+      "scrapedAt": "2026-12-13T12:16:03.253Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -578,7 +586,7 @@
       "source": "https://menunet.cz/restaurace/ChIJ78awPAC9C0cRPWrWLiVLFyE/delivery-menu-id/",
       "phone": "+420 731 585 442",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T12:01:30.121Z",
+      "scrapedAt": "2026-12-13T12:16:21.396Z",
       "sections": [
         {
           "title": "DÖNER KEBAB",
@@ -779,7 +787,7 @@
       "source": "https://pippigrill-stodulky.choiceqr.com/section:menu/sendvice-s-pastrami",
       "phone": "+420 774 304 494",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T12:01:13.381Z",
+      "scrapedAt": "2026-12-13T12:16:02.799Z",
       "sections": [
         {
           "title": "Do křupava smažené",
@@ -1060,7 +1068,7 @@
       "source": "https://speedlo.cz/app/pizzacipolla/papa-cipolla-reporyje/wb/menu",
       "phone": "+420 725 558 866",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-13T12:01:13.381Z",
+      "scrapedAt": "2026-12-13T12:16:02.799Z",
       "sections": [
         {
           "title": "Nejprodávanější",
