@@ -301,7 +301,8 @@ async function ocrImageUrls(imageUrls) {
   candidates.sort((a, b) => {
     const toDate = (d) => {
       const m = d.match(/(\d{1,2})\.(\d{1,2})/);
-      return m ? parseInt(m[2]) * 100 + parseInt(m[1]) : 0;
+      // OCR-garbled dates ("1.57.139") must not outrank real ones
+      return m && m[2] <= 12 && m[1] <= 31 ? parseInt(m[2]) * 100 + parseInt(m[1]) : 0;
     };
     return toDate(b.menuDate) - toDate(a.menuDate);
   });
