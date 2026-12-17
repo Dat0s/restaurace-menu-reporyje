@@ -1,31 +1,27 @@
 {
-  "lastUpdated": "2026-12-17T09:02:05.794Z",
+  "lastUpdated": "2026-12-17T09:16:39.284Z",
   "restaurants": [
     {
       "name": "Bistro a Kavárna Na náměstí",
       "source": "https://kavarnananamesti.cz/#Menu",
       "phone": "+420 739 563 091",
-      "menuDate": "Středa 16. 12.",
-      "scrapedAt": "2026-12-17T09:01:18.747Z",
+      "menuDate": "Čtvrtek 17. 12.",
+      "scrapedAt": "2026-12-17T09:15:58.001Z",
       "sections": [
         {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Pórková polévka",
-              "price": "75 Kč"
-            },
-            {
-              "name": "Fazolová polévka s uzeným",
-              "price": "75 Kč"
+              "name": "Kuřecí vývar s nudlemi",
+              "price": "85 Kč"
             },
             {
               "name": "Tom Yum s krevetami, rýžovými nudlemi, rajčaty a koriandrem",
               "price": "195 Kč"
             },
             {
-              "name": "Hovězí v koprové omáčce s bramborami grenaille",
-              "price": "245 Kč"
+              "name": "Čočka na kyselo s uzenou krkovicí a vajíčkem na hniličku",
+              "price": "195 Kč"
             },
             {
               "name": "Kukuřičné kuřecí stehno na divoko s bramborovou kaší",
@@ -84,6 +80,14 @@
             {
               "name": "Jablkovo-mandlový koláč s mascarpone",
               "price": "95 Kč"
+            },
+            {
+              "name": "Domácí věneček",
+              "price": "75 Kč"
+            },
+            {
+              "name": "Bílková roláda s karamelizovanými jablky a karamelem",
+              "price": "85 Kč"
             }
           ]
         },
@@ -107,7 +111,7 @@
       "source": "https://pohotovka.cz/#menu",
       "phone": "+420 775 104 350",
       "menuDate": "17.12.2026",
-      "scrapedAt": "2026-12-17T09:01:36.390Z",
+      "scrapedAt": "2026-12-17T09:16:10.685Z",
       "sections": [
         {
           "title": "Polévky",
@@ -324,7 +328,7 @@
       "source": "https://pivovarfood.cz/#catering",
       "phone": "+420 274 772 837",
       "menuDate": "",
-      "scrapedAt": "2026-12-17T09:01:35.309Z",
+      "scrapedAt": "2026-12-17T09:16:09.722Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -446,7 +450,7 @@
       "source": "https://reporyjskasokolovna.cz/",
       "phone": "+420 731 484 493",
       "menuDate": "Čtvrtek 17.12.",
-      "scrapedAt": "2026-12-17T09:01:20.408Z",
+      "scrapedAt": "2026-12-17T09:15:59.355Z",
       "sections": [
         {
           "title": "POLÉVKA",
@@ -738,7 +742,7 @@
       "source": "https://www.instagram.com/svoboda_reznictvi/",
       "phone": "+420 251 625 847",
       "menuDate": "14.12. - 18.12.",
-      "scrapedAt": "2026-12-17T09:01:49.342Z",
+      "scrapedAt": "2026-12-17T09:16:22.369Z",
       "sections": [
         {
           "title": "Pondělí",
@@ -832,7 +836,7 @@
       "source": "https://menunet.cz/restaurace/ChIJ78awPAC9C0cRPWrWLiVLFyE/delivery-menu-id/",
       "phone": "+420 731 585 442",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-17T09:02:05.787Z",
+      "scrapedAt": "2026-12-17T09:16:39.279Z",
       "sections": [
         {
           "title": "DÖNER KEBAB",
@@ -1033,7 +1037,7 @@
       "source": "https://pippigrill-stodulky.choiceqr.com/section:menu/sendvice-s-pastrami",
       "phone": "+420 774 304 494",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-17T09:01:35.428Z",
+      "scrapedAt": "2026-12-17T09:16:09.805Z",
       "sections": [
         {
           "title": "Do křupava smažené",
@@ -1106,7 +1110,7 @@
       "source": "https://mamabowl.cz/menu",
       "phone": "+420 704 246 868",
       "menuDate": "",
-      "scrapedAt": "2026-12-17T09:01:49.611Z",
+      "scrapedAt": "2026-12-17T09:16:22.688Z",
       "sections": [
         {
           "title": "Happy Hour",
@@ -1314,7 +1318,7 @@
       "source": "https://speedlo.cz/app/pizzacipolla/papa-cipolla-reporyje/wb/menu",
       "phone": "+420 725 558 866",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-17T09:01:35.428Z",
+      "scrapedAt": "2026-12-17T09:16:09.804Z",
       "sections": [
         {
           "title": "Nejprodávanější",
