@@ -1,43 +1,19 @@
 {
-  "lastUpdated": "2026-12-20T23:50:39.147Z",
+  "lastUpdated": "2026-12-21T00:02:20.521Z",
   "restaurants": [
     {
       "name": "Bistro a Kavárna Na náměstí",
       "source": "https://kavarnananamesti.cz/#Menu",
       "phone": "+420 739 563 091",
-      "menuDate": "Neděle 20. 12.",
-      "scrapedAt": "2026-12-20T23:50:19.925Z",
+      "menuDate": "V pondělí zavřeno",
+      "scrapedAt": "2026-12-21T00:01:25.827Z",
       "sections": [
         {
-          "title": "Hlavní jídla",
+          "title": "",
           "items": [
             {
-              "name": "Kuřecí polévka s kokosovým mlékem, houbami a rýžovými nudlemi",
-              "price": "85 Kč"
-            },
-            {
-              "name": "Hovězí na červeném víně s gratinovanými bramborami, žampiony a perlovými cibulkami",
-              "price": "325 Kč"
-            },
-            {
-              "name": "Kapří hranolky s bramborovo-zelným salátem s koprem a zakysanou smetanou",
-              "price": "315 Kč"
-            },
-            {
-              "name": "Bramborové noky s gorgonzolou, špenátem a vlašskými ořechy",
-              "price": "285 Kč"
-            },
-            {
-              "name": "Roláda z kukuřičného kuřete se smaženou polentou a kapary",
-              "price": "285 Kč"
-            },
-            {
-              "name": "Španělský ptáček s pošírovaným vejcem a jasmínovou rýží",
-              "price": "295 Kč"
-            },
-            {
-              "name": "Čočka na kyselo s uzenou krkovicí a vajíčkem na hniličku",
-              "price": "195 Kč"
+              "name": "Na dnes není žádné denní menu",
+              "price": ""
             }
           ]
         },
@@ -98,8 +74,8 @@
       "name": "Jídelna Pohotovka",
       "source": "https://pohotovka.cz/#menu",
       "phone": "+420 775 104 350",
-      "menuDate": "20.12.2026",
-      "scrapedAt": "2026-12-20T23:50:22.529Z",
+      "menuDate": "21.12.2026",
+      "scrapedAt": "2026-12-21T00:01:37.815Z",
       "sections": [
         {
           "title": "Polévky",
@@ -158,91 +134,18 @@
       "name": "Kantýna STAPO",
       "source": "https://www.facebook.com/groups/1396911425536833",
       "phone": "+420 739 657 009",
-      "menuDate": "14.12.2026",
-      "scrapedAt": "2026-12-16T23:02:41.770Z",
+      "menuDate": "",
+      "isFallback": true,
+      "scrapedAt": "2026-12-21T00:02:20.515Z",
       "sections": [
         {
-          "title": "Pondělí",
+          "title": "Polední menu",
           "items": [
             {
-              "name": "Polévka: Květákový krém s krutony",
-              "price": "119 Kč"
-            },
-            {
-              "name": "1: Drůbeží játra na cibulce, rýže",
-              "price": "119 Kč"
-            },
-            {
-              "name": "2: Kuřecí kapsa, americké brambory, tatarská omáčka",
-              "price": "119 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Úterý",
-          "items": [
-            {
-              "name": "Polévka: Kulajda s houbami",
-              "price": "119 Kč"
-            },
-            {
-              "name": "1: Masové kuličky v rajské omáčce, těstoviny",
-              "price": "119 Kč"
-            },
-            {
-              "name": "2: Pečené kuřecí stehno s rýží",
-              "price": "119 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Středa",
-          "items": [
-            {
-              "name": "Polévka: Vývar 5 masem a nudlemi",
-              "price": "119 Kč"
-            },
-            {
-              "name": "1: Zapečené těstoviny se sýrem, zelný salát",
-              "price": "119 Kč"
-            },
-            {
-              "name": "2: Kuřecí ražničí s klobásou, šťouchané brambory",
-              "price": "119 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Čtvrtek",
-          "items": [
-            {
-              "name": "Polévka: Dršťková",
-              "price": "119 Kč"
-            },
-            {
-              "name": "1: Smažený květák, vařené brambory, tatarská omáčka",
-              "price": "119 Kč"
-            },
-            {
-              "name": "2: Vepřový perkelt s jasmínovou rýží",
-              "price": "119 Kč"
-            }
-          ]
-        },
-        {
-          "title": "Pátek",
-          "items": [
-            {
-              "name": "Polévka: Mexická luštěninová",
-              "price": "119 Kč"
-            },
-            {
-              "name": "1: Jehněčí na česneku, špenát, bramborový knedlík",
-              "price": "119 Kč"
-            },
-            {
-              "name": "2: Smažený vepřový řízek, vařené brambory s pažitkou",
-              "price": "119 Kč"
+              "prefix": "Dnešní menu se nepodařilo načíst — aktuální nabídku najdete na ",
+              "name": "Facebooku Kantýny STAPO",
+              "price": "",
+              "link": "https://www.facebook.com/groups/1396911425536833"
             }
           ]
         }
@@ -253,16 +156,118 @@
       "source": "https://pivovarfood.cz/#catering",
       "phone": "+420 274 772 837",
       "menuDate": "",
-      "scrapedAt": "2026-12-20T23:50:21.575Z",
+      "scrapedAt": "2026-12-21T00:01:37.163Z",
       "sections": [
         {
-          "title": "Víkend",
+          "title": "Polední menu",
           "items": [
             {
-              "name": "stálé menu",
-              "prefix": "O víkendu polední menu není. Prohlédněte si ",
-              "price": "",
-              "link": "https://pivovarfood.cz/menu"
+              "name": "Polévka v ceně menu. Polévka samostatné",
+              "price": "60 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Úterý",
+          "items": [
+            {
+              "name": "1. Kuřecí steak \"Hawai', hranolky",
+              "price": "199 Kč"
+            },
+            {
+              "name": "2. Karbanátky s bramborovou kaší -199 Kč",
+              "price": ""
+            },
+            {
+              "name": "3. Těstoviny se slaninou a špenátem, smet. omáčka",
+              "price": "199 Kč"
+            },
+            {
+              "name": "4. Pelmeně",
+              "price": "199 Kč"
+            },
+            {
+              "name": "5. Míchaný salát s kuřecím masem",
+              "price": "199 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Středa",
+          "items": [
+            {
+              "name": "1. Smažená křídla s hranolky a česnekovou omáčkou",
+              "price": "199 Kč"
+            },
+            {
+              "name": "2. Vepř. steak zapeč. se slaninou, cibuli a sýrem amer. brambory",
+              "price": "199 Kč"
+            },
+            {
+              "name": "3. Spaghetti s tomato, kuř. maso, kukuřice, olivy, rozmarýn, cibule, rajčata",
+              "price": ""
+            },
+            {
+              "name": "parmezán,",
+              "price": "199 Kč"
+            },
+            {
+              "name": "4. Tortilla s kuřecím masem a krokety",
+              "price": "199 Kč"
+            },
+            {
+              "name": "5. Míchaný salát s mozzarellou",
+              "price": "199 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Čtvrtek",
+          "items": [
+            {
+              "name": "1. Vepřová krkovička s pikantní omáčkou, vařený brambor",
+              "price": "199 Kč"
+            },
+            {
+              "name": "2. Kuřecí plátek na grilu, amer. brambory",
+              "price": "199 Kč"
+            },
+            {
+              "name": "3. Špagety Carbonara",
+              "price": "199 Kč"
+            },
+            {
+              "name": "4. Varenyky se zelím s cibulkou a zakysanou smetanou",
+              "price": "199 Kč"
+            },
+            {
+              "name": "5. Mix salátů s orestovanýmíi žampiony",
+              "price": "199 Kč"
+            }
+          ]
+        },
+        {
+          "title": "Pátek",
+          "items": [
+            {
+              "name": "1. Krutí játra na cibulce s rýží",
+              "price": "199 Kč"
+            },
+            {
+              "name": "2. Vepřový plátek se sýrovou omáčkou a krokety",
+              "price": "199 Kč"
+            },
+            {
+              "name": "3. Penne Arabiata — tomato, kuřecí maso, česnek, chilli",
+              "price": "199 Kč"
+            },
+            {
+              "name": "4. Karpatský banoš s brynzou a škvarky",
+              "price": "199 Kč"
+            },
+            {
+              "name": "5. Míchaný salát s krabími tyčinkami",
+              "price": "199 Kč"
             }
           ]
         }
@@ -272,18 +277,9 @@
       "name": "Řeporyjská Sokolovna",
       "source": "https://reporyjskasokolovna.cz/",
       "phone": "+420 731 484 493",
-      "menuDate": "Pondělí 14.12.",
-      "scrapedAt": "2026-12-20T23:50:21.574Z",
+      "menuDate": "Pondělí 21.12.",
+      "scrapedAt": "2026-12-21T00:01:27.287Z",
       "sections": [
-        {
-          "title": "",
-          "items": [
-            {
-              "name": "Na dnes není žádné denní menu",
-              "price": ""
-            }
-          ]
-        },
         {
           "title": "POLÉVKA",
           "items": [
@@ -552,14 +548,16 @@
       "name": "Řeznictví Svoboda",
       "source": "https://www.instagram.com/svoboda_reznictvi/",
       "phone": "+420 251 625 847",
-      "menuDate": "14.12. - 18.12.",
-      "scrapedAt": "2026-12-20T23:50:22.529Z",
+      "menuDate": "",
+      "isFallback": true,
+      "scrapedAt": "2026-12-21T00:02:05.587Z",
       "sections": [
         {
           "title": "Polední menu",
           "items": [
             {
-              "name": "Podívejte se na Instagram @svoboda_reznictvi",
+              "prefix": "Menu nebylo nalezeno. Podívejte se na Instagram ",
+              "name": "@svoboda_reznictvi",
               "price": "",
               "link": "https://www.instagram.com/svoboda_reznictvi/"
             }
@@ -572,7 +570,7 @@
       "source": "https://menunet.cz/restaurace/ChIJ78awPAC9C0cRPWrWLiVLFyE/delivery-menu-id/",
       "phone": "+420 731 585 442",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-20T23:50:39.140Z",
+      "scrapedAt": "2026-12-21T00:02:20.515Z",
       "sections": [
         {
           "title": "DÖNER KEBAB",
@@ -773,7 +771,7 @@
       "source": "https://pippigrill-stodulky.choiceqr.com/section:menu/sendvice-s-pastrami",
       "phone": "+420 774 304 494",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-20T23:50:21.575Z",
+      "scrapedAt": "2026-12-21T00:01:37.246Z",
       "sections": [
         {
           "title": "Do křupava smažené",
@@ -846,7 +844,7 @@
       "source": "https://mamabowl.cz/menu",
       "phone": "+420 704 246 868",
       "menuDate": "",
-      "scrapedAt": "2026-12-20T23:50:22.856Z",
+      "scrapedAt": "2026-12-21T00:02:05.797Z",
       "sections": [
         {
           "title": "Happy Hour",
@@ -1054,7 +1052,7 @@
       "source": "https://speedlo.cz/app/pizzacipolla/papa-cipolla-reporyje/wb/menu",
       "phone": "+420 725 558 866",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-20T23:50:21.575Z",
+      "scrapedAt": "2026-12-21T00:01:37.246Z",
       "sections": [
         {
           "title": "Nejprodávanější",
