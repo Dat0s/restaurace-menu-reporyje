@@ -1,43 +1,35 @@
 {
-  "lastUpdated": "2026-12-23T09:02:23.129Z",
+  "lastUpdated": "2026-12-23T09:16:59.053Z",
   "restaurants": [
     {
       "name": "Bistro a Kavárna Na náměstí",
       "source": "https://kavarnananamesti.cz/#Menu",
       "phone": "+420 739 563 091",
-      "menuDate": "Úterý 22. 12.",
-      "scrapedAt": "2026-12-23T09:01:34.737Z",
+      "menuDate": "Středa 23. 12.",
+      "scrapedAt": "2026-12-23T09:16:06.348Z",
       "sections": [
         {
           "title": "Hlavní jídla",
           "items": [
             {
-              "name": "Rybí polévka",
+              "name": "Zelná polévka s uzeným",
               "price": "85 Kč"
             },
             {
-              "name": "Hovězí na červeném víně s gratinovanými bramborami, žampiony a perlovými cibulkami",
-              "price": "325 Kč"
-            },
-            {
-              "name": "Kapří hranolky s bramborovo-zelným salátem s koprem a zakysanou smetanou",
-              "price": "315 Kč"
-            },
-            {
-              "name": "Bramborové noky s gorgonzolou, špenátem a vlašskými ořechy",
-              "price": "285 Kč"
-            },
-            {
-              "name": "Kuře Kyjev s bylinkovým máslem, bramborovou kaší a naloženou mrkví",
-              "price": "285 Kč"
-            },
-            {
-              "name": "Španělský ptáček s pošírovaným vejcem a jasmínovou rýží",
+              "name": "Hovězí na černém pivu s gratinovanými bramborami, žampiony a perlovými cibulkami",
               "price": "295 Kč"
             },
             {
-              "name": "Čočka na kyselo s uzenou krkovicí a vajíčkem na hniličku",
-              "price": "195 Kč"
+              "name": "Kuře na houbách s krupicovými noky",
+              "price": "245 Kč"
+            },
+            {
+              "name": "Vinná klobása s bramborovou kaší a vejmrdou",
+              "price": "225 Kč"
+            },
+            {
+              "name": "Kuřecí řízek s bramborovou kaší",
+              "price": "265 Kč"
             }
           ]
         },
@@ -62,12 +54,16 @@
               "price": "95 Kč"
             },
             {
-              "name": "Domácí věneček",
-              "price": "75 Kč"
+              "name": "Bílková roláda s jahodami a mascarpone",
+              "price": "85 Kč"
             },
             {
               "name": "Cookies s čokoládou",
               "price": "59 Kč"
+            },
+            {
+              "name": "Linecký koláč se švestkami a drobenkou",
+              "price": "95 Kč"
             }
           ]
         },
@@ -91,7 +87,7 @@
       "source": "https://pohotovka.cz/#menu",
       "phone": "+420 775 104 350",
       "menuDate": "23.12.2026",
-      "scrapedAt": "2026-12-23T09:01:48.124Z",
+      "scrapedAt": "2026-12-23T09:16:19.993Z",
       "sections": [
         {
           "title": "Polévky",
@@ -210,7 +206,7 @@
       "phone": "+420 739 657 009",
       "menuDate": "",
       "isFallback": true,
-      "scrapedAt": "2026-12-23T09:02:23.117Z",
+      "scrapedAt": "2026-12-23T09:16:59.045Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -230,7 +226,7 @@
       "source": "https://pivovarfood.cz/#catering",
       "phone": "+420 274 772 837",
       "menuDate": "",
-      "scrapedAt": "2026-12-23T09:01:47.367Z",
+      "scrapedAt": "2026-12-23T09:16:19.287Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -352,7 +348,7 @@
       "source": "https://reporyjskasokolovna.cz/",
       "phone": "+420 731 484 493",
       "menuDate": "Středa 23.12.",
-      "scrapedAt": "2026-12-23T09:01:35.966Z",
+      "scrapedAt": "2026-12-23T09:16:07.570Z",
       "sections": [
         {
           "title": "POLÉVKA",
@@ -645,7 +641,7 @@
       "phone": "+420 251 625 847",
       "menuDate": "",
       "isFallback": true,
-      "scrapedAt": "2026-12-23T09:02:07.202Z",
+      "scrapedAt": "2026-12-23T09:16:43.714Z",
       "sections": [
         {
           "title": "Polední menu",
@@ -665,7 +661,7 @@
       "source": "https://menunet.cz/restaurace/ChIJ78awPAC9C0cRPWrWLiVLFyE/delivery-menu-id/",
       "phone": "+420 731 585 442",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-23T09:02:23.117Z",
+      "scrapedAt": "2026-12-23T09:16:59.046Z",
       "sections": [
         {
           "title": "DÖNER KEBAB",
@@ -866,7 +862,7 @@
       "source": "https://pippigrill-stodulky.choiceqr.com/section:menu/sendvice-s-pastrami",
       "phone": "+420 774 304 494",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-23T09:01:47.468Z",
+      "scrapedAt": "2026-12-23T09:16:19.385Z",
       "sections": [
         {
           "title": "Do křupava smažené",
@@ -939,7 +935,7 @@
       "source": "https://mamabowl.cz/menu",
       "phone": "+420 704 246 868",
       "menuDate": "",
-      "scrapedAt": "2026-12-23T09:02:07.475Z",
+      "scrapedAt": "2026-12-23T09:16:43.991Z",
       "sections": [
         {
           "title": "Happy Hour",
@@ -1147,7 +1143,7 @@
       "source": "https://speedlo.cz/app/pizzacipolla/papa-cipolla-reporyje/wb/menu",
       "phone": "+420 725 558 866",
       "menuDate": "Stálé menu",
-      "scrapedAt": "2026-12-23T09:01:47.468Z",
+      "scrapedAt": "2026-12-23T09:16:19.385Z",
       "sections": [
         {
           "title": "Nejprodávanější",
